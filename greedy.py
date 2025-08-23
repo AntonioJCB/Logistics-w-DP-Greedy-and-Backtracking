@@ -1,4 +1,3 @@
-from typing import List, Tuple
 import time
 import matplotlib.pyplot as plt
 import statistics
